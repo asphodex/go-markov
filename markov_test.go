@@ -2,10 +2,11 @@ package markov_test
 
 import (
 	"context"
+	"testing"
+
 	"github.com/asphodex/go-markov"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"testing"
 )
 
 func TestNewSubstitutionSystem(t *testing.T) {

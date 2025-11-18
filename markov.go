@@ -25,6 +25,9 @@ func NewSubstitutionSystem(
 		return nil, ErrNoSubstitutions
 	}
 
+	subs := make([]Substitution, 0, len(substitutions))
+	copy(subs, substitutions)
+
 	return &SubstitutionSystem{
 		substitutions: substitutions,
 		maxSteps:      maxSteps,
